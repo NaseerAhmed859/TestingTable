@@ -1,0 +1,50 @@
+*{
+    margin: 5px;
+    padding: 4px;
+    box-sizing: border-box;
+}
+P{
+    margin-left: 600px;
+    margin-top: 30px;
+}
+table{
+     margin-top: 40px;
+    margin-left: 150px;
+    border-collapse: collapse;
+}
+th{
+    color: rgb(255, 62, 62);
+}
+.tr{
+    background-color: brown;
+}
+.one{
+    background-color: rgb(249, 49, 49);
+}
+.two{
+    background-color: rgb(249, 249, 150);
+}
+.three{
+    background-color: rgb(246, 246, 4);
+}
+.four{
+    background-color: rgb(141, 177, 245);
+}
+.five{
+    background-color: rgb(249, 249, 176);
+}
+.six{
+    background-color: rgb(196, 227, 196);
+}
+.seven{
+    background-color: rgb(148, 239, 239);
+}
+.eth{
+    background-color: rgb(217, 213, 213);
+}
+.nith{
+    background-color: rgb(249, 165, 106);
+}
+.ten{
+    background-color: rgb(238, 210, 140);
+}
